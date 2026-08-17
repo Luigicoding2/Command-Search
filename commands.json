@@ -1,0 +1,232 @@
+[
+  {
+    "name": "alias",
+    "platform": "Linux",
+    "category": "System",
+    "description": "Creates a shortcut name for a longer command sequence.",
+    "example": "alias ll='ls -la'",
+    "explanation": "ll: The name of the shortcut.\n'ls -la': The actual command that will run when you type 'll'.",
+    "risk": "Safe",
+    "risk_msg": "Only lasts for the current terminal session unless saved to your shell profile."
+  },
+  {
+    "name": "attrib",
+    "platform": "CMD",
+    "category": "Files",
+    "description": "Displays or changes file attributes (read-only, hidden, system).",
+    "example": "attrib +h private.txt",
+    "explanation": "+h: Makes the file hidden.\nprivate.txt: The target file to hide.",
+    "risk": "Caution",
+    "risk_msg": "Hiding files can make them hard to locate later. Does not encrypt or secure data."
+  },
+  {
+    "name": "brew",
+    "platform": "macOS",
+    "category": "System",
+    "description": "The Homebrew package manager for installing command-line tools.",
+    "example": "brew install wget",
+    "explanation": "install: Tells brew to download and install a package.\nwget: The package name to install.",
+    "risk": "Caution",
+    "risk_msg": "Downloads software from external repositories. Ensure you trust the package name."
+  },
+  {
+    "name": "cd",
+    "platform": "CMD",
+    "category": "Navigation",
+    "description": "Changes the current working directory to a different folder path.",
+    "example": "cd C:\\Projects\\MyApp",
+    "explanation": "C:\\Projects\\MyApp: The absolute folder path you want to navigate into.",
+    "risk": "Safe",
+    "risk_msg": "Only changes the shell focus to another folder. Does not alter any files."
+  },
+  {
+    "name": "dir",
+    "platform": "CMD",
+    "category": "Files",
+    "description": "Lists all files and subdirectories located inside the current directory.",
+    "example": "dir /a /o:d",
+    "explanation": "/a: Shows all files including hidden ones.\n/o:d: Sorts files chronologically, oldest to newest.",
+    "risk": "Safe",
+    "risk_msg": "Read-only listing command. Safe to run at any time."
+  },
+  {
+    "name": "del",
+    "platform": "CMD",
+    "category": "Files",
+    "description": "Permanently deletes one or more files from the filesystem.",
+    "example": "del /f /q log.txt",
+    "explanation": "/f: Forces deletion of read-only files.\n/q: Quiet mode, does not prompt for confirmation.\nlog.txt: The specific file to be deleted.",
+    "risk": "Danger",
+    "risk_msg": "Deletes files permanently bypassing the Recycle Bin. Cannot be undone."
+  },
+  {
+    "name": "echo",
+    "platform": "Linux",
+    "category": "System",
+    "description": "Prints/outputs a line of text to the terminal screen.",
+    "example": "echo \"Hello World\"",
+    "explanation": "\"Hello World\": The text string to print out.",
+    "risk": "Safe",
+    "risk_msg": "Only prints text. Has no impact on settings or files."
+  },
+  {
+    "name": "find",
+    "platform": "Linux",
+    "category": "Files",
+    "description": "Searches for files in a directory hierarchy based on criteria.",
+    "example": "find . -name \"*.png\"",
+    "explanation": ".: Start search in current directory.\n-name \"*.png\": Find files ending with .png suffix.",
+    "risk": "Safe",
+    "risk_msg": "Read-only search utility. Safe to run."
+  },
+  {
+    "name": "Get-ChildItem",
+    "platform": "PowerShell",
+    "category": "Files",
+    "description": "Retrieves items and child items in one or more specified locations.",
+    "example": "Get-ChildItem -Path . -Recurse -Filter *.log",
+    "explanation": "-Path .: Targets the current directory.\n-Recurse: Searches all subfolders recursively.\n-Filter *.log: Restricts search to files ending in .log.",
+    "risk": "Safe",
+    "risk_msg": "Read-only search command. Safe to run."
+  },
+  {
+    "name": "history",
+    "platform": "Linux",
+    "category": "System",
+    "description": "Displays the list of previously executed command lines.",
+    "example": "history 10",
+    "explanation": "10: Limit output to the last 10 commands run.",
+    "risk": "Safe",
+    "risk_msg": "Displays history log file. Safe to run."
+  },
+  {
+    "name": "ipconfig",
+    "platform": "CMD",
+    "category": "Network",
+    "description": "Displays all current TCP/IP network configuration values.",
+    "example": "ipconfig /all",
+    "explanation": "/all: Displays detailed configuration information for all adapters.",
+    "risk": "Safe",
+    "risk_msg": "Query-only network check. Safe to run."
+  },
+  {
+    "name": "kill",
+    "platform": "Linux",
+    "category": "System",
+    "description": "Sends a termination signal to run processes by ID (PID).",
+    "example": "kill -9 1245",
+    "explanation": "-9: Forces immediate shutdown (SIGKILL).\n1245: The target process ID to close.",
+    "risk": "Caution",
+    "risk_msg": "Forcing processes to close may result in unsaved data loss."
+  },
+  {
+    "name": "ls",
+    "platform": "Linux",
+    "category": "Files",
+    "description": "Lists directory contents with details and sorting options.",
+    "example": "ls -l -a -h",
+    "explanation": "-l: Long format showing file size, permissions, owner, and date.\n-a: Includes hidden files starting with a dot (.).\n-h: Human-readable file sizes (e.g. 4.2K, 12M).",
+    "risk": "Safe",
+    "risk_msg": "Read-only command. Displays information only."
+  },
+  {
+    "name": "mkdir",
+    "platform": "Linux",
+    "category": "Files",
+    "description": "Creates one or more new directories.",
+    "example": "mkdir -p ./src/assets",
+    "explanation": "-p: Creates parent directories if they do not exist.\n./src/assets: The new folder hierarchy path.",
+    "risk": "Caution",
+    "risk_msg": "Creates new folders on the system, but does not modify existing data."
+  },
+  {
+    "name": "netstat",
+    "platform": "CMD",
+    "category": "Network",
+    "description": "Displays active TCP connections and listening ports.",
+    "example": "netstat -a -n",
+    "explanation": "-a: Displays all active connections and ports.\n-n: Displays addresses and port numbers numerically.",
+    "risk": "Safe",
+    "risk_msg": "Read-only network monitor tool."
+  },
+  {
+    "name": "ping",
+    "platform": "macOS",
+    "category": "Network",
+    "description": "Sends ICMP echo request packets to verify network connectivity.",
+    "example": "ping -c 4 google.com",
+    "explanation": "-c 4: Stops sending packets after 4 requests.\ngoogle.com: The host address being verified.",
+    "risk": "Safe",
+    "risk_msg": "Network connectivity check. Safe to run."
+  },
+  {
+    "name": "Remove-Item",
+    "platform": "PowerShell",
+    "category": "Files",
+    "description": "Deletes specified files, folders, or items permanently.",
+    "example": "Remove-Item -Path .\\node_modules -Recurse -Force",
+    "explanation": "-Path .\\node_modules: Targets node_modules folder.\n-Recurse: Deletes all nested subdirectories and files.\n-Force: Deletes read-only or hidden files without asking.",
+    "risk": "Danger",
+    "risk_msg": "Deletes folders recursively and permanently without confirmation. Double-check path before executing."
+  },
+  {
+    "name": "rm",
+    "platform": "Linux",
+    "category": "Files",
+    "description": "Removes files or directories from the system.",
+    "example": "rm -r -f ./temp_cache",
+    "explanation": "-r: Recursive directory deletion.\n-f: Force deletion without prompting.\n./temp_cache: The target folder path.",
+    "risk": "Danger",
+    "risk_msg": "Deletes files or folders permanently. A typo in the path can destroy system files."
+  },
+  {
+    "name": "ssh",
+    "platform": "Linux",
+    "category": "Network",
+    "description": "Connects and logs into a remote system securely.",
+    "example": "ssh -p 22 user@server.com",
+    "explanation": "-p 22: Specifies connection port.\nuser@server.com: Login user and host name.",
+    "risk": "Caution",
+    "risk_msg": "Connects to external systems. Ensure the destination server fingerprint is verified."
+  },
+  {
+    "name": "touch",
+    "platform": "Linux",
+    "category": "Files",
+    "description": "Updates access/modification timestamps of files, or creates empty files.",
+    "example": "touch config.json",
+    "explanation": "config.json: The target file to create/touch.",
+    "risk": "Safe",
+    "risk_msg": "Safe. Creates a blank file if it doesn't exist, otherwise updates timestamps."
+  },
+  {
+    "name": "uname",
+    "platform": "Linux",
+    "category": "System",
+    "description": "Prints detailed system information.",
+    "example": "uname -a",
+    "explanation": "-a: Prints all system information including OS kernel version and hardware type.",
+    "risk": "Safe",
+    "risk_msg": "Read-only query command. Safe to run."
+  },
+  {
+    "name": "whoami",
+    "platform": "Linux",
+    "category": "System",
+    "description": "Prints the active username of the current user session.",
+    "example": "whoami",
+    "explanation": "No arguments: Retrieves current user profile name.",
+    "risk": "Safe",
+    "risk_msg": "Simple query command. Safe to run."
+  },
+  {
+    "name": "zip",
+    "platform": "Linux",
+    "category": "Files",
+    "description": "Packages and compresses files into a zip archive.",
+    "example": "zip -r backup.zip ./data",
+    "explanation": "-r: Traverses and packs directories recursively.\nbackup.zip: The output file path.\n./data: Target folder containing source files to compress.",
+    "risk": "Safe",
+    "risk_msg": "Creates archive file, does not modify or delete source files."
+  }
+]

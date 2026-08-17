@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>commandsearch</title>
+    <link href="/main.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="window-titlebar" style="--wails-draggable:drag">
+    <div class="window-title">commandsearch</div>
+    <div class="window-controls" style="--wails-draggable:none">
+        <button class="win-btn" onclick="window.runtime.WindowMinimise()">-</button>
+        <button class="win-btn close" onclick="window.runtime.Quit()">x</button>
+    </div>
+</div>
+<div class="app-container">
+    <div class="sidebar">
+        <div class="search-box">
+            <input autocomplete="off" id="search-input" placeholder="Search commands..." type="text"/>
+        </div>
+        <div class="section-title">PLATFORMS</div>
+        <div class="platform-list" id="platform-filters">
+            <button class="platform-btn active" data-platform="all">All Platforms</button>
+            <button class="platform-btn" data-platform="CMD">Windows CMD</button>
+            <button class="platform-btn" data-platform="PowerShell">PowerShell</button>
+            <button class="platform-btn" data-platform="Linux">Linux</button>
+            <button class="platform-btn" data-platform="macOS">macOS</button>
+        </div>
+        <div class="sidebar-footer">
+            <div>commandsearch v1.0.0</div>
+            <div style="font-size: 11px; margin-top: 4px; color: var(--text-muted);">Open Source Database</div>
+        </div>
+    </div>
+    <div class="main-content">
+        <div class="alphabet-bar" id="alphabet-bar"></div>
+        <div class="results-area" id="results-area">
+            <div class="welcome-card">
+                <h2>Quick Reference Shell Guide</h2>
+                <p>Select a platform, type a search query, or click a letter from A-Z above to discover shell commands. Every command lists direct risk ratings and detailed flag breakdowns so you can execute them with confidence.</p>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="/main.js"></script>
+</body>
+</html>

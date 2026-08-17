@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # commandsearch
 
 A lightweight, open-source desktop application that helps developers and system administrators instantly find the right terminal command across Windows CMD, PowerShell, Linux, and macOS without wasting time searching through documentation, forums, or AI chatbots.
@@ -132,3 +133,6 @@ To add new commands, edit `commands.json` and submit a pull request. No code cha
 ## License
 
 This project is open source. Feel free to fork, modify, and distribute.
+=======
+# Command-Search
+>>>>>>> afa92fb849ddf46abe8921001e483eed3394deb6

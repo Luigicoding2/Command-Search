@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # commandsearch
 
 A lightweight, open-source desktop application that helps developers and system administrators instantly find the right terminal command across Windows CMD, PowerShell, Linux, and macOS without wasting time searching through documentation, forums, or AI chatbots.
